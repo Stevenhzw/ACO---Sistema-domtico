@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🏛️ Universidad Don Bosco
+# Universidad Don Bosco
 ### Facultad de Ingeniería — Escuela de Computación
 **Asignatura:** Arquitectura de Computadoras (`ACO941`)  
 **Proyecto:** Etapa 4 — Implementación y Despliegue de Sistema Domótico IoT Integral  
@@ -9,7 +9,7 @@
 
 ---
 
-### 👨‍💻 Integrantes del Equipo
+### Integrantes del Equipo
 
 | Nombre Completo | Carnet | Rol / Contribución Principal |
 | :--- | :---: | :--- |
@@ -30,7 +30,7 @@
 
 ---
 
-## 📋 Descripción General del Proyecto
+## Descripción General del Proyecto
 
 En esta cuarta y última etapa se concretó la integración total del ecosistema domótico, unificando el hardware simulado en la nube (**Wokwi**) con la infraestructura de servidores desplegada en las fases previas sobre **Ubuntu Server (`192.168.31.51`)**.
 
@@ -43,7 +43,7 @@ El sistema implementa una **arquitectura desacoplada de cuatro capas** capaz de 
 
 ---
 
-## 🏗️ Arquitectura e Infraestructura Desplegada (Fases 1 a 4)
+## Arquitectura e Infraestructura Desplegada (Fases 1 a 4)
 
 Todos los servicios de backend se encuentran contenerizados y aislados dentro de la red interna de **Docker** en la máquina virtual subida a este repositorio:
 
